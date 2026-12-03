@@ -83,3 +83,13 @@ library had too few distinct shots (vertical, pleated, Perfect Fit).
   with/without pelmet images swapped to a clear pelmet example vs a plain cassette, with
   rewritten explanations; new "Specialist blackout systems" section covering Bloc Blinds
   BlocOut, Blind Screen and motorised blackout (researched from official sources); FAQ replaced.
+
+## Post-round-2 live review fixes (3 Dec)
+
+- Homepage: photo-0046 (a personal photo of a child, captioned as plantation shutters in
+  "Care in every detail") replaced with photo-0017 (real white plantation shutters, bay
+  window); "Recent installations" first photo (unmade bed, photo-0040) replaced with
+  photo-0020 (tidy room, full-width shutters).
+- Day & Night: context photo-0212 (room with a cardboard box) replaced with photo-0205.
+- All photo-banner heroes brightened further: lighter shade overlay + stronger image
+  brightness in v6-revisions.css.

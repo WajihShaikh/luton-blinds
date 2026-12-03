@@ -56,3 +56,7 @@ main a:hover img, main a:focus-visible img,
 
 /* V7 (round 2): lighter product-page heroes; blinds sit high in frame */
 .photo-banner-image{filter:brightness(1.09) saturate(1.03);object-position:center 28%}
+
+/* V7 review fixes: brighter photo banners (lighter shade overlay) */
+.photo-banner-image{filter:brightness(1.13) saturate(1.04)}
+.photo-banner-shade{background:linear-gradient(90deg,rgba(10,14,12,.46),rgba(16,17,16,.29) 50%,rgba(11,14,12,.40)),linear-gradient(0deg,rgba(18,21,17,.18),transparent 42%)}
