@@ -48,3 +48,38 @@ sitewide: the header and mega menu are repeated in all 29 pages, and the new
   from the shared folder" referred to screenshots that were not in the
   pasted text, so the pictures could not be identified. Awaiting the
   screenshots before touching or deleting any image.
+
+## Round 2 (client handwritten notes) — product pages
+
+Image audit: every content image on the 9 product pages was visually checked against
+the full client library (300+ photos viewed). Wrong-type images replaced with verified
+correct-type photos; 14 close-up/detail crops were created from client photos where the
+library had too few distinct shots (vertical, pleated, Perfect Fit).
+
+- Roller: gallery day-and-night image and a shutter image in related cards replaced;
+  new "Motorised and double roller blinds" section (Alexa/Google, scenes, double rollers);
+  FAQ replaced with 5 trending questions; hero tint lightened (all product heroes).
+- Vertical: hero replaced (bright wide verticals); 89mm card had a shutter photo and
+  127mm card a Roman photo — both replaced with real verticals; all roller/other images
+  replaced with vertical-blind photos; new commercial section (fire-retardant fabrics,
+  schools/hospitals/offices/warehouses); FAQ replaced. Note: the library holds only ~6
+  distinct vertical-blind installations, so some installs appear in more than one slot.
+- Venetian & Wooden: hero was a roller photo — replaced; roller images in "See the
+  difference", materials cards and context replaced with real Venetians (wood, faux wood
+  kitchen, aluminium metal kitchen); care image was day-and-night — replaced; FAQ replaced.
+- Roman: hero kept (it is a Roman blind) but display improved (lighter tint, better crop
+  position); care image replaced with a different Roman photo; related cards fixed; FAQ replaced.
+- Day & Night: every content image was a different blind type — all replaced with verified
+  day-and-night photos; hero replaced; FAQ replaced.
+- Pleated: hero was a Roman blind — replaced; only one image on the page was pleated —
+  all slots now pleated photos/crops from the library's three pleated installations; FAQ replaced.
+- Perfect Fit: hero and all images were shutters/other blinds — replaced with frame-fitted
+  (Perfect Fit style) photos; FAQ replaced.
+- Motorised: shutter photo removed; new sections on motor brands (Somfy, Louvolite, Ellard)
+  and which blinds can be motorised (roller, day & night, Roman, Venetian, pleated, skylight,
+  lantern); smart-home copy expanded (Alexa/Google, scenes, schedules); FAQ replaced.
+  Hero VIDEO still outstanding — no video files exist in the client library.
+- Complete Blackout: hero was a house exterior — replaced with a real blackout bedroom photo;
+  with/without pelmet images swapped to a clear pelmet example vs a plain cassette, with
+  rewritten explanations; new "Specialist blackout systems" section covering Bloc Blinds
+  BlocOut, Blind Screen and motorised blackout (researched from official sources); FAQ replaced.
