@@ -93,3 +93,19 @@ library had too few distinct shots (vertical, pleated, Perfect Fit).
 - Day & Night: context photo-0212 (room with a cardboard box) replaced with photo-0205.
 - All photo-banner heroes brightened further: lighter shade overlay + stronger image
   brightness in v6-revisions.css.
+
+## Round 3 — SEO pass, scope A (on-page only)
+
+- All 29 pages: keyword-led titles (product + made-to-measure + Luton) and rewritten meta
+  descriptions using the client's trust terms (free home visit, free survey and quote, no
+  obligation, measuring and fitting included, child-safe options). BBSA / warranty /
+  family-run claims NOT used — unconfirmed by the client.
+- Open Graph title/description added to every page, matching the new titles/metas.
+- Banner H1s on product/service pages now carry the product + Luton (homepage design
+  headline kept). Hero image alt texts rewritten to describe the product and service.
+- Areas page: town chips replaced with the client's full list (27 towns: Luton areas,
+  Dunstable, Central Beds, Bedford, Milton Keynes, Herts) and intro copy rewritten.
+  Woburn, Rickmansworth and Tring chips from the old list were dropped as they are not
+  on the client's list.
+- Not done (scopes B/C, not approved): repair/fitting-only page, extra shutter-style
+  content, town landing pages.
