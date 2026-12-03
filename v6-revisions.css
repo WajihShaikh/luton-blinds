@@ -1,0 +1,55 @@
+/* Luton Blinds V6 — client revision round (Dec 2026)
+   1. Lighter, brighter hero and menu imagery
+   2. Sitewide image brightening on hover
+   3. Mixed corner treatment (not all fully rounded)
+   4. Five-item trust ribbon that wraps instead of crowding
+   5. Two-column curtains list in the mega menu (9 items) */
+
+/* 1 — hero: the photo itself is bright; lighten the tint so it feels open */
+.photo-banner-image { filter: brightness(1.07) saturate(1.04); }
+.photo-banner-shade {
+  background: linear-gradient(90deg, rgba(16, 15, 12, .42), rgba(14, 13, 11, .30) 52%, rgba(15, 14, 12, .34));
+}
+.home-photo-banner .photo-banner-shade {
+  background: linear-gradient(90deg, rgba(17, 19, 15, .36), rgba(17, 19, 15, .18) 54%, rgba(17, 19, 15, .20)),
+              linear-gradient(0deg, rgba(16, 18, 12, .14), transparent 46%);
+}
+
+/* 1 — mega menu left images: lighter tint, brighter photo */
+.mega-visual-image img { filter: brightness(1.08) saturate(1.05); }
+.mega-visual:after {
+  background: linear-gradient(180deg, transparent 42%, rgba(19, 17, 15, .52) 100%);
+}
+
+/* 2 — brighten images on hover, sitewide */
+main img { transition: filter .35s ease; }
+main a:hover img, main a:focus-visible img,
+.mini-product:hover img, .compare-card:hover img,
+.editorial-image:hover > img, .page-hero-photo:hover img,
+.visual:hover img, .review-photo:hover img {
+  filter: brightness(1.08) saturate(1.05);
+}
+.mega-visual:hover .mega-visual-image img { filter: brightness(1.13) saturate(1.06); }
+.collection-tile:hover img, .collection-tile:focus-visible img { filter: brightness(1.08) saturate(1.06); }
+
+/* 3 — mixed corners: alternating soft / sharp pairings instead of uniform rounding */
+.mega-visual { border-radius: 20px 6px 20px 6px; }
+.collection-tile, .collection-tile:nth-child(2), .collection-tile:nth-child(3) { border-radius: 6px 20px 6px 20px; }
+.collection-tile:nth-child(2) { border-radius: 20px 6px 20px 6px; }
+.mini-product .visual { border-radius: 14px 4px 14px 4px; }
+.editorial-image > img { border-radius: 20px 6px 20px 6px; }
+.editorial-image .inset { border-radius: 6px; }
+.page-hero-photo img { border-radius: 18px 6px 18px 6px; }
+.compare-card { border-radius: 14px 4px 14px 4px; }
+.faq { border-radius: 12px 4px 12px 4px; }
+
+/* 4 — trust ribbon: five items, wraps cleanly rather than crowding one line */
+.trust-ribbon .container { flex-wrap: wrap; justify-content: center; row-gap: 10px; }
+.trust-point { flex: 1 1 190px; justify-content: center; text-align: center; }
+
+/* 5 — curtains mega menu: 9 items in two columns on desktop */
+@media (min-width: 861px) {
+  .mega-groups-curtains .mega-links-list {
+    display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px;
+  }
+}
