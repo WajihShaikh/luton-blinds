@@ -144,3 +144,34 @@
 
 /* menu visuals: keep the subject centred */
 .mega-visual-image img{object-position:center 45%}
+/* V7.1: blinds guide comparison table, local pages */
+.compare-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:#fff}
+.compare-table{width:100%;min-width:760px;border-collapse:collapse;font-size:.95rem}
+.compare-table th,.compare-table td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.compare-table thead th{background:var(--cream);font-family:Manrope,system-ui,sans-serif;color:var(--ink);font-size:.9rem}
+.compare-table tbody th{font-family:Manrope,system-ui,sans-serif;white-space:nowrap}
+.compare-table tbody th a{color:var(--rose);text-decoration:none}
+.compare-table tbody th a:hover{text-decoration:underline}
+.compare-table tr:last-child td,.compare-table tr:last-child th{border-bottom:0}
+.compare-note{color:var(--ink2);font-size:.9rem;margin-top:12px}
+.local-chips{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 22px}
+.local-chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:.92rem;color:var(--ink)}
+.area-card .area-page{margin:0;font-size:.9rem;font-weight:600}
+.area-card .area-page a{color:var(--rose)}
+/* V7.1: keep banner text readable on bright photos without darkening the whole image */
+.photo-banner-content{position:relative;isolation:isolate}
+.photo-banner-content::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(980px,110%);height:135%;transform:translate(-50%,-50%);background:radial-gradient(ellipse at center,rgba(18,16,14,.34) 0%,rgba(18,16,14,.2) 45%,rgba(18,16,14,0) 72%);pointer-events:none}
+.photo-banner-content h1{text-shadow:0 1px 2px rgba(0,0,0,.28),0 2px 22px rgba(0,0,0,.38)}
+.photo-banner-content p{text-shadow:0 1px 2px rgba(0,0,0,.55),0 1px 14px rgba(0,0,0,.45)}
+.photo-banner .btn-banner-outline{background:rgba(18,16,14,.28);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+@media (max-width:720px){
+.compare-wrap{overflow:visible;border:0;background:none;border-radius:0}
+.compare-table{min-width:0}
+.compare-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.compare-table tbody,.compare-table tr,.compare-table th,.compare-table td{display:block}
+.compare-table tr{background:#fff;border:1px solid var(--line);border-radius:14px 4px 14px 4px;padding:14px 16px;margin-bottom:12px}
+.compare-table tbody th{padding:0 0 8px;border:0;font-size:1.08rem;white-space:normal}
+.compare-table td{display:grid;grid-template-columns:112px 1fr;gap:10px;padding:7px 0;border:0;border-top:1px solid var(--line);font-size:.93rem}
+.compare-table td::before{content:attr(data-label);font-weight:600;color:var(--ink);font-size:.86rem}
+.compare-table tr:last-child td{border-top:1px solid var(--line)}
+}

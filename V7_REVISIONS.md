@@ -46,6 +46,34 @@ Actions taken:
 - **Overlays:** all page banners use the light overlay.
 - **Thin text:** 66 short benefit cards (7–13 words) now have a second sentence with specific detail. Every product page is now 940–1,560 words.
 
+## Second voice note (WhatsApp, 7 Dec): three new pages
+The client asked for three more pages, mainly for SEO: "Different types of blinds explained in Luton", a Dunstable page and a Houghton Regis page. He also asked for them to be linked from the areas we cover.
+
+- **`types-of-blinds-explained-luton.html`** (about 2,200 words). Its sections are:
+  - a comparison table of 10 blind types: how each works, light control, blackout, what it's good for and what to bear in mind. On phones the table becomes one card per blind type;
+  - detailed cards for every blind type, grouped as fabric blinds, slatted blinds, fitting systems and particular windows. Each card links to its product page;
+  - light-filtering vs dim-out vs blackout fabrics;
+  - choosing by room;
+  - how blinds are operated;
+  - a "Blinds for Luton homes" section listing Luton neighbourhoods;
+  - FAQs.
+- **`blinds-dunstable.html`** (about 1,300 words). It covers:
+  - the local service;
+  - the Dunstable areas and nearby villages we visit;
+  - six product cards suited to local homes (bays, conservatories, lofts and more);
+  - how it works;
+  - why made to measure;
+  - examples of our work;
+  - local FAQs.
+- **`blinds-houghton-regis.html`** (about 1,200 words). It has its own copy, with a "New home? Start here" section for new-build homes, its own areas list, product cards and FAQs.
+- **Linking:**
+  - the Dunstable and Houghton Regis cards on the Areas page link to their pages;
+  - the Advice page links to the guide;
+  - all three pages are in the footer of every page;
+  - the three pages link to each other.
+- **Banner readability:** a soft shade now sits only behind the banner text, with a crisper text shadow and a lightly tinted outline button. Bright photos stay bright, but the heading, lead text and buttons are readable on every banner.
+- None of the pages make claims about prices, lead times, years in business or numbers of installs. The work photos are labelled "Examples of our work", with no claim about where they were taken.
+
 ## Page by page
 - **Home:**
   - The trust ribbon is cut from 5 items to 4 on one line: Made to measure · Free home visit & quote · Free fitting · Fully guaranteed.
