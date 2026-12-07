@@ -235,3 +235,7 @@ The five unused bare-glass stock photos were deleted from `assets/stock/` and fr
 | Christmas promotional hero ("up to 50% off") | **Christmas Sale: up to 50% off** hero on the home page, plus an offer line in the top bar of every page (also shown on phones). The normal hero is kept and returns **automatically after 15 January 2027**. The offer runs from 1 December 2026 to the end of 15 January 2027 (client request) (`PROMO_START` / `PROMO_END` in `build.py`). Preview links: `index.html?promo=on` / `?promo=off`. Small print: "Selected products only. Ask us for details when you book." Photo: Unsplash (credit in `assets/stock/CREDITS.txt`). |
 
 **Client to confirm:** which products are included in the offer and whether the end date is right. UK pricing rules require "up to 50% off" to be genuine: some products must really be 50% off a price they were actually sold at.
+
+## V7.7: client WhatsApp
+- Christmas offer now runs until the end of **15 January 2027**; the normal home page hero and top bar return automatically on 16 January.
+- Phones: the section tabs under the page banner (Overview, Options, Gallery, Questions, Book) were cut off on the right. On screens up to 620px wide they now sit in equal columns, icon above label, so every tab is visible without scrolling. Checked at 375px and 320px wide.
