@@ -268,3 +268,9 @@ html.xmas-on .topline .xmas-line{display:inline}
   .chapter-link span{white-space:nowrap}
   .chapter-link .ui-icon{width:18px;height:18px}
 }
+
+/* V7.8: on phones the privacy/cookie tables scroll inside their own box instead of making the whole page scroll sideways */
+@media (max-width:620px){
+  .legal table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .legal th,.legal td{min-width:110px}
+}

@@ -239,3 +239,6 @@ The five unused bare-glass stock photos were deleted from `assets/stock/` and fr
 ## V7.7: client WhatsApp
 - Christmas offer now runs until the end of **15 January 2027**; the normal home page hero and top bar return automatically on 16 January.
 - Phones: the section tabs under the page banner (Overview, Options, Gallery, Questions, Book) were cut off on the right. On screens up to 620px wide they now sit in equal columns, icon above label, so every tab is visible without scrolling. Checked at 375px and 320px wide.
+
+## V7.8: Privacy page on phones
+- The cookie table on the Privacy & Cookies page was wider than a phone screen, so the whole page could be dragged sideways. On screens up to 620px wide the table now scrolls inside its own box and the page stays put. Found while checking every page at 390px wide.
