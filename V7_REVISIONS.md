@@ -225,3 +225,13 @@ The five unused bare-glass stock photos were deleted from `assets/stock/` and fr
 | "The small icon in the logo should be favicon" | New favicon made from the arched blinds icon in the approved logo: `favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` (phones' home screen) and `icon-192.png`. All 33 pages link to it. |
 | "Did you add pages for Dunstable, Houghton Regis and Harlington?" | Dunstable and Houghton Regis pages were already live. **New page: `blinds-harlington.html`**, covering Harlington and nearby villages (Toddington, Westoning, Sharpenhoe, Upper Sundon, Chalton, Barton-le-Clay, Flitwick). It has the same structure as the other two local pages and uses only the client's own photos. It is linked from every footer, the Areas page (Harlington card), the Dunstable and Houghton Regis pages and the Types of Blinds guide. |
 | Perfect Fit shutter photo ("This is perfect fit shutter blind") | Waiting for the original photo file. The WhatsApp screenshot is too small (about 240×320) to use on the site. Once received it goes on the Perfect Fit Shutters page. |
+
+## V7.6: client WhatsApp (cookie notice, Christmas offer)
+
+| Request | What changed |
+|---|---|
+| Perfect Fit shutter photo | Client will upload it later. The page is unchanged for now. |
+| "Could we have the cookies notice and pop up?" | A cookie notice now pops up on the first visit to any page, with **Accept all** and **Essential only** buttons given equal weight. The choice is remembered for 12 months (browser local storage, `lb-cookie-consent`). A **Cookie settings** link at the bottom of every page and on the Privacy page reopens it. The Privacy & Cookies page explains this. The site still sets no tracking cookies. If analytics are added later, load them only when `window.LBConsent.analytics()` is true (or on the `lb-cookie-consent` event). Code: `v7-site.js` plus styles in `v7-revisions.css`. |
+| Christmas promotional hero ("up to 50% off") | **Christmas Sale: up to 50% off** hero on the home page, plus an offer line in the top bar of every page (also shown on phones). The normal hero is kept and returns **automatically on 1 January 2027**. The offer runs from 1 December to 31 December 2026 (`PROMO_START` / `PROMO_END` in `build.py`). Preview links: `index.html?promo=on` / `?promo=off`. Small print: "Selected products only. Ask us for details when you book." Photo: Unsplash (credit in `assets/stock/CREDITS.txt`). |
+
+**Client to confirm:** which products are included in the offer and whether the end date is right. UK pricing rules require "up to 50% off" to be genuine: some products must really be 50% off a price they were actually sold at.

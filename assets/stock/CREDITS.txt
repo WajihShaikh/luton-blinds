@@ -12,3 +12,4 @@ insect-screen.webp           https://unsplash.com/photos/x4QzjQnKR4g  (Lucas van
 pinch-pleat.webp             https://unsplash.com/photos/tIgnjxFh720
 ceiling-track-curtains.webp  https://unsplash.com/photos/MfbQOer86JI
 roman-dining.webp            https://unsplash.com/photos/BvwqekCs7gw  (Sergei Tokarev)
+christmas-shutters.webp      https://unsplash.com/photos/VXlUgmI6ToE  (Element5 Digital), Christmas offer hero
