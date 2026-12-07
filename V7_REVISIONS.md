@@ -217,3 +217,11 @@ The client's last round was about photos that showed the wrong product or repeat
 The five unused bare-glass stock photos were deleted from `assets/stock/` and from `CREDITS.txt`.
 
 **Still needs real photos from the client:** genuine Perfect Fit shutters and a roof lantern with blinds fitted. Until then those two subjects use illustrations, not other products' photos.
+
+## V7.5: client WhatsApp (favicon, Harlington, Perfect Fit shutter photo)
+
+| Request | What changed |
+|---|---|
+| "The small icon in the logo should be favicon" | New favicon made from the arched blinds icon in the approved logo: `favicon.ico`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` (phones' home screen) and `icon-192.png`. All 33 pages link to it. |
+| "Did you add pages for Dunstable, Houghton Regis and Harlington?" | Dunstable and Houghton Regis pages were already live. **New page: `blinds-harlington.html`**, covering Harlington and nearby villages (Toddington, Westoning, Sharpenhoe, Upper Sundon, Chalton, Barton-le-Clay, Flitwick). It has the same structure as the other two local pages and uses only the client's own photos. It is linked from every footer, the Areas page (Harlington card), the Dunstable and Houghton Regis pages and the Types of Blinds guide. |
+| Perfect Fit shutter photo ("This is perfect fit shutter blind") | Waiting for the original photo file. The WhatsApp screenshot is too small (about 240×320) to use on the site. Once received it goes on the Perfect Fit Shutters page. |

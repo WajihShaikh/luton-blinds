@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 6 237 237"><defs><linearGradient id="slats" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A55B79"/><stop offset="1" stop-color="#EBDCE3"/></linearGradient></defs><g class="blinds-icon">
+ <path d="M23 196 V106 A86 86 0 0 1 195 106 V196" fill="none" stroke="#8A0027" stroke-width="13"/>
+ <path d="M32 112 H187" fill="none" stroke="#830028" stroke-width="8"/>
+ <path d="M109 109 V22 M109 110 L60 61 M109 110 L156 61" stroke="#8A0027" stroke-width="7" fill="none"/>
+ <circle cx="109" cy="110" r="13" fill="#870024"/>
+ <rect x="36" y="128" width="148" height="18" fill="url(#slats)"/>
+ <rect x="36" y="154" width="148" height="19" fill="url(#slats)"/>
+ <rect x="36" y="180" width="148" height="15" fill="url(#slats)"/>
+ <path d="M173 121 V179" stroke="#800020" stroke-width="5" stroke-linecap="round"/>
+ <rect x="167" y="178" width="13" height="22" rx="5" fill="#8B0028"/>
+ <path d="M1 223 C33 196 72 191 110 203 C157 219 188 226 223 197 C203 227 162 235 117 220 C70 203 41 205 1 223Z" fill="#718456"/>
+</g></svg>
