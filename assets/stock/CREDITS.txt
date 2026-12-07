@@ -3,11 +3,6 @@ Stock photos in this folder are from Unsplash and used under the Unsplash Licens
 Each one can be swapped for a real Luton Blinds installation photo at any time.
 
 File                         Unsplash photo
-lantern-a.webp               https://unsplash.com/photos/Sh5E8W32oKw
-lantern-b.webp               https://unsplash.com/photos/XrOn2PSbdg0
-lantern-c.webp               https://unsplash.com/photos/UcDsdLX6BCk
-lantern-d.webp               https://unsplash.com/photos/IL87ecy6WT8
-rooflights.webp              https://unsplash.com/photos/nmw1IO9CCno  (Brett Jordan)
 reception-rollers.webp       https://unsplash.com/photos/Q_g_D4OMqjg
 hospital-ward.webp           https://unsplash.com/photos/_fdWqec7VRo
 council-sign.webp            https://unsplash.com/photos/BUUMetaLqqQ  (Peter Wilkinson)

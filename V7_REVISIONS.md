@@ -187,3 +187,33 @@ Where the client's folders had no suitable photo (roof lanterns, hospital, counc
 | Made-to-Measure Curtains | Include information on the curtain types in the Curtains menu on this page (wave, pinch pleat, voile, pencil pleat and others) | The short style cards are replaced by a full "Curtain types explained" guide: pencil pleat, wave, eyelet, pinch pleat, voile, blackout, thermal and electric. Each has a photo, two paragraphs and "Hangs from / The look / Best for" facts, with jump links at the top. The menu links (`#wave`, `#eyelet`, `#pencil-pleat`, `#pinch-pleat`, `#electric`, `#voile`) land on the matching section, and the "Options" tab in the page bar points to the guide. |
 
 Also: the Plantation page's "You might also like" card for Perfect Fit Shutters no longer uses the balcony shutter photo.
+
+---
+
+# V7.4: full photo audit (7 December 2026)
+
+The client's last round was about photos that showed the wrong product or repeated a room, so every photo on every page and in every Inspiration filter was checked close up against what its section names. These were found and fixed:
+
+| Where | Problem | Fix |
+|-------|---------|-----|
+| Pleated Blinds: "Perfect Fit pleated" card | Photo was a Perfect Fit **Venetian** (ladder strings visible), not pleated | Replaced with a genuine Perfect Fit pleated blind on a patio door (`n140`) |
+| Bay & Shaped Shutters: top photo; Plantation Shutters: related card | Photo (`n049`) was white **wooden Venetian blinds** in a bay, not shutters | Replaced with real bay shutters (`0239` top, `0231` related card); the curved-bay card now uses `0234` so no room repeats |
+| Skylight Blinds | Three Unsplash roof-lantern photos and a rooflight photo showed bare glass with **no blinds** | "What are skylight blinds?" now shows the client's loft with two blackout skylight blinds (`0014`); "Where they work best" shows the client's pleated conservatory roof blinds (`n106`); "Motorised" shows the Somfy remote; the "Roof lanterns" card is an illustration of a lantern with a blind made for each glazed panel |
+| Motorised Blinds: roof-lantern section | Same bare-glass lantern photo, and an unrelated kitchen inset | Replaced with the same lantern illustration |
+| Conservatory Blinds | Hero and "Side window and door blinds" card were the **same conservatory** | Card now shows white verticals across glazed garden doors (`n147`) |
+| Blackout & Thermal Curtains | Editorial and "Blackout and thermal combined" card were the **same room** | Card now shows heavy lined navy curtains (`0032`) |
+| Made-to-Measure Curtains | Thermal row photo was mostly a Venetian blind; pelmet photo and a related card were the same room | Thermal row uses `0032`; related card uses `0394` |
+| Commercial Blinds: top photo | A bank's name was readable on the building outside the window | Photo cropped so no third-party branding shows |
+| Home page | "Motorised & Smart" card used a conservatory photo with no evidence it is motorised; "Plantation" card used the Perfect Fit shutters photo | Motorised card shows the Somfy remote; Plantation card shows full-height plantation shutters (`n225`) |
+| Perfect Fit Blinds | Alt text called a standard window Venetian "Perfect Fit" | Alt text corrected |
+
+**Inspiration filters**: photos moved to the right filter:
+- `0305`, `0276`, `0076` and `0206` are wooden Venetians (they had been in Shutters, Roman and Day & Night).
+- `n206` is a shutter (it had been in Venetian).
+- `0372` and `0374` are Roman blinds (they had been in Roller).
+- `0298` is a day and night blind (it had been in Blackout).
+- `0131` (not a shutter) and `n073` (no blind visible) were removed.
+
+The five unused bare-glass stock photos were deleted from `assets/stock/` and from `CREDITS.txt`.
+
+**Still needs real photos from the client:** genuine Perfect Fit shutters and a roof lantern with blinds fitted. Until then those two subjects use illustrations, not other products' photos.
