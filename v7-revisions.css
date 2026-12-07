@@ -182,3 +182,31 @@
 .room-list li a{color:inherit;text-decoration:none}
 .room-list li a:hover{text-decoration:underline}
 .room-list li:has(a:focus-visible){outline:2px solid currentColor;outline-offset:2px}
+
+/* V7.3 — diagram in an editorial block (Perfect Fit shutters) */
+.editorial-image>.editorial-diagram{width:100%;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--cream)}
+.editorial-diagram svg{width:100%;height:100%;display:block}
+
+/* V7.3 — curtain types guide (Made-to-Measure Curtains) */
+.guide-jump{justify-content:center;margin:0 auto 40px;max-width:940px}
+.guide-rows{display:grid;gap:64px}
+.guide-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;scroll-margin-top:150px}
+.guide-row.flip .guide-media{order:2}
+.guide-media img,.guide-media .diagram{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px 4px 12px 4px;display:block;background:var(--cream)}
+.guide-media .diagram svg{width:100%;height:100%;display:block}
+.guide-kicker{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.guide-copy h3{font-size:clamp(24px,2.4vw,32px);margin:8px 0 14px}
+.guide-copy p{color:#686560;font-size:15px;line-height:1.75;margin-bottom:14px}
+.guide-facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:20px 0 16px}
+.guide-facts div{padding:14px 14px 14px 0}
+.guide-facts div+div{padding-left:14px;border-left:1px solid var(--line)}
+.guide-facts dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:#8a847d;margin-bottom:5px}
+.guide-facts dd{margin:0;font-size:14px;font-weight:600;color:var(--ink);line-height:1.45}
+@media(max-width:820px){
+  .guide-rows{gap:44px}
+  .guide-row{grid-template-columns:1fr;gap:18px}
+  .guide-row.flip .guide-media{order:0}
+  .guide-facts{grid-template-columns:1fr}
+  .guide-facts div,.guide-facts div+div{padding:10px 0;border-left:0}
+  .guide-facts div+div{border-top:1px solid var(--line)}
+}

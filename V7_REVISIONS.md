@@ -174,3 +174,16 @@ Every page was checked photo by photo for the same room appearing twice, or a ph
 
 ## Stock photos
 Where the client's folders had no suitable photo (roof lanterns, hospital, council, sub-contracting, pinch pleat, ceiling-track curtains, a Roman blind), royalty-free Unsplash photos were used. They are in `assets/stock/` with credits in `assets/stock/CREDITS.txt`, and can each be swapped for a real install photo later.
+
+---
+
+# V7.3 — client WhatsApp round 2 (7 December 2026)
+
+| Page | Client said | Done |
+|------|-------------|------|
+| Perfect Fit Shutters | Top photos are wrong and repeated | None of the supplied photos show genuine Perfect Fit (frame-fitted) shutters; they are standard plantation shutters. The "What are Perfect Fit shutters?" photo pair is replaced by a clear illustration of a shutter fitted inside each sash of a uPVC window, with the handle, sill and wall left clear. |
+| Perfect Fit Shutters | "Function" and "Doors and balconies" pictures are incorrect | Both are now illustrations: one shutter in three positions (louvres open, closed, opening with the window), and French doors with a shutter inside the glass of each door. The "Appearance" card is now an illustration comparing a standard shutter with a Perfect Fit shutter. The "Where they work best" photo and the gallery of standard shutters were removed, so the page no longer shows any plantation shutters as Perfect Fit. The hero (shutters fitted within the glass of French doors) stays. |
+| Made-to-Measure Curtains | Voile card shows blackout curtains; use that photo under Blackout and a voile photo under Voile | Done: Voile shows sheer voile curtains (`n187`), Blackout shows the client's blackout curtains (`n068`). |
+| Made-to-Measure Curtains | Include information on the curtain types in the Curtains menu on this page (wave, pinch pleat, voile, pencil pleat and others) | The short style cards are replaced by a full "Curtain types explained" guide: pencil pleat, wave, eyelet, pinch pleat, voile, blackout, thermal and electric. Each has a photo, two paragraphs and "Hangs from / The look / Best for" facts, with jump links at the top. The menu links (`#wave`, `#eyelet`, `#pencil-pleat`, `#pinch-pleat`, `#electric`, `#voile`) land on the matching section, and the "Options" tab in the page bar points to the guide. |
+
+Also: the Plantation page's "You might also like" card for Perfect Fit Shutters no longer uses the balcony shutter photo.
