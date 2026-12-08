@@ -242,7 +242,7 @@ html.xmas-on .topline .xmas-line{display:inline}
 .xmas-content .xmas-small{font-size:12px;color:#f3e6e9;margin:16px 0 0;opacity:.9}
 @media(max-width:760px){
   .xmas-hero{align-items:flex-end}
-  .xmas-hero .xmas-img{object-position:78% center}
+  .xmas-hero .xmas-img{object-position:96% center}
   .xmas-hero .xmas-shade{background:linear-gradient(180deg,rgba(46,6,17,.1) 0%,rgba(46,6,17,.55) 38%,rgba(46,6,17,.92) 70%)}
   .xmas-content{padding-top:200px;padding-bottom:44px}
   .xmas-content .button-row .btn{flex:1 1 auto}

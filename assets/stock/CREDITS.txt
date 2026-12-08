@@ -12,4 +12,6 @@ insect-screen.webp           https://unsplash.com/photos/x4QzjQnKR4g  (Lucas van
 pinch-pleat.webp             https://unsplash.com/photos/tIgnjxFh720
 ceiling-track-curtains.webp  https://unsplash.com/photos/MfbQOer86JI
 roman-dining.webp            https://unsplash.com/photos/BvwqekCs7gw  (Sergei Tokarev)
-christmas-shutters.webp      https://unsplash.com/photos/VXlUgmI6ToE  (Element5 Digital), Christmas offer hero
+christmas-shutters.webp      https://unsplash.com/photos/VXlUgmI6ToE  (Element5 Digital), previous Christmas hero, no longer used
+christmas-blinds.webp        https://unsplash.com/photos/TU0YHHniMSs  (Ronnie George), Christmas offer hero; flipped left-to-right so the tree sits clear of the text
+book-hero-blinds.webp        https://unsplash.com/photos/Vrves6bwN78  (Decima Athens), Book a home visit hero
